@@ -1,6 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Web Agency — Premium Bilingual Website
 
-## Getting Started
+Modern, bilingual (Greek/English) web development agency platform built with Next.js 16, Tailwind CSS v4, Supabase, and Resend.
+
+## Stack
+
+- **Framework**: Next.js 16 App Router + TypeScript
+- **Styling**: Tailwind CSS v4 + shadcn/ui
+- **Animations**: Framer Motion
+- **i18n**: next-intl (Greek default, `/el` + `/en` routes)
+- **Database**: Supabase (Postgres + Storage)
+- **Email**: Resend
+- **Forms**: React Hook Form + Zod
+- **Deployment**: Vercel (primary) / Netlify
+
+## Setup
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Configure environment variables
+
+```bash
+cp .env.example .env.local
+```
+
+Fill in your values in `.env.local`:
+- `NEXT_PUBLIC_SUPABASE_URL` + `NEXT_PUBLIC_SUPABASE_ANON_KEY` + `SUPABASE_SERVICE_ROLE_KEY` — from Supabase project settings
+- `RESEND_API_KEY` — from resend.com
+- `OWNER_EMAIL` — your email for receiving notifications
+- `FROM_EMAIL` — verified sender domain in Resend
+- `NEXT_PUBLIC_SITE_URL` — your production URL
+
+### 3. Set up Supabase
+
+1. Create a new Supabase project at supabase.com
+2. Run `supabase-schema.sql` in the SQL Editor
+3. Create a storage bucket named `request-files` (private, 10MB limit)
+
+### 4. Set up Resend
+
+1. Create an account at resend.com
+2. Add and verify your domain (for production)
+3. For testing, use `onboarding@resend.dev` as FROM_EMAIL
+
+### 5. Run the development server
 
 First, run the development server:
 

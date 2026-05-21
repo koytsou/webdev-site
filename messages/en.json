@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "title": "Web Development Services | Modern Websites for Professionals",
+    "description": "Request a quote for a modern, fast, and mobile-friendly website for your business."
+  },
+  "nav": {
+    "services": "Services",
+    "process": "Process",
+    "portfolio": "Portfolio",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "getQuote": "Get a Quote"
+  },
+  "hero": {
+    "badge": "Available for new projects",
+    "headline": "I build modern websites that",
+    "headlineAccent": "grow your business",
+    "subheadline": "From landing pages to e-shops — mobile-first design, speed, and SEO built in. Fast delivery, clear communication.",
+    "ctaPrimary": "Get a Quote",
+    "ctaSecondary": "View Services",
+    "stats": {
+      "projects": "Projects",
+      "projectsNum": "50+",
+      "experience": "Years of experience",
+      "experienceNum": "3+",
+      "satisfaction": "Client satisfaction",
+      "satisfactionNum": "100%"
+    }
+  },
+  "services": {
+    "badge": "Services",
+    "title": "What I can build",
+    "titleAccent": "for you",
+    "subtitle": "I design and develop digital solutions that serve real business needs.",
+    "items": [
+      {
+        "title": "Business Website",
+        "description": "Professional online presence that inspires trust and showcases your services in the best possible way."
+      },
+      {
+        "title": "Landing Page",
+        "description": "High-conversion pages designed to turn visitors into customers. Focused, fast, and effective."
+      },
+      {
+        "title": "E-shop",
+        "description": "Complete online store with secure payments, product management, and excellent UX."
+      },
+      {
+        "title": "Redesign",
+        "description": "Modernize your existing website with contemporary design, improved performance, and a mobile-first approach."
+      },
+      {
+        "title": "SEO Optimization",
+        "description": "Proper SEO structure and technical optimization for better visibility in search engines."
+      },
+      {
+        "title": "Maintenance & Support",
+        "description": "Ongoing support, updates, and monitoring of your website after delivery."
+      }
+    ]
+  },
+  "process": {
+    "badge": "Process",
+    "title": "How we work",
+    "titleAccent": "together",
+    "subtitle": "Simple, transparent process from the first request to delivery and beyond.",
+    "steps": [
+      {
+        "title": "Request",
+        "description": "Fill out the form with your needs. Tell me what you want to build."
+      },
+      {
+        "title": "Discovery",
+        "description": "I reach out within 24 hours to discuss the details of your project."
+      },
+      {
+        "title": "Quote",
+        "description": "I send you a detailed proposal with pricing, timeline, and scope of work."
+      },
+      {
+        "title": "Design & Build",
+        "description": "Development begins with regular updates and feedback opportunities at every step."
+      },
+      {
+        "title": "Delivery",
+        "description": "I deliver the finished website with full training and documentation."
+      },
+      {
+        "title": "Support",
+        "description": "I remain available for any changes, questions, or technical support you need."
+      }
+    ]
+  },
+  "portfolio": {
+    "badge": "Portfolio",
+    "title": "Work that",
+    "titleAccent": "speaks for itself",
+    "subtitle": "Projects in progress. You'll see samples of my work here soon.",
+    "placeholder": "Coming soon",
+    "cta": "Interested? Request a quote"
+  },
+  "whyChooseMe": {
+    "badge": "Why me",
+    "title": "The difference you",
+    "titleAccent": "can feel",
+    "subtitle": "I don't just build websites. I build digital presences that work for you.",
+    "features": [
+      {
+        "title": "Modern Design",
+        "description": "UI/UX that impresses and converts visitors into customers."
+      },
+      {
+        "title": "Fast Delivery",
+        "description": "I meet deadlines. Delivered on time, every time."
+      },
+      {
+        "title": "Clear Communication",
+        "description": "Always available, always informed. No surprises."
+      },
+      {
+        "title": "Mobile-First",
+        "description": "Your website looks perfect on every device, from mobile to desktop."
+      },
+      {
+        "title": "SEO-Ready",
+        "description": "Proper structure from the start for better search engine rankings."
+      },
+      {
+        "title": "Post-Delivery Support",
+        "description": "I don't disappear after delivery. I'm here for whatever you need."
+      }
+    ]
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Frequently asked",
+    "titleAccent": "questions",
+    "subtitle": "Have questions? Here are the most common ones. If you don't find what you're looking for, reach out.",
+    "items": [
+      {
+        "question": "How much does a website cost?",
+        "answer": "It depends on the type and requirements of the project. A simple landing page starts from €300, a business website from €500, and an e-shop from €800. Fill out the form to receive a detailed quote based on your specific needs."
+      },
+      {
+        "question": "How long does it take to build?",
+        "answer": "A landing page is typically completed in 1-2 weeks. A full business website in 2-4 weeks. An e-shop may take 3-6 weeks. The timeline depends on complexity and how quickly content is provided."
+      },
+      {
+        "question": "Do I need a domain and hosting already?",
+        "answer": "Not at all. I can help you choose and set up a domain and hosting. If you already have them, we can use what you have."
+      },
+      {
+        "question": "Can you redesign an existing website?",
+        "answer": "Absolutely. Redesign is one of my core services. I can modernize the design, improve performance, and make your site mobile-friendly without losing your existing content."
+      },
+      {
+        "question": "Will it be mobile-friendly?",
+        "answer": "Absolutely. All websites I build are mobile-first, meaning they're designed for mobile phones and tablets first, then desktop. This is essential for both usability and SEO."
+      },
+      {
+        "question": "Do you provide support after delivery?",
+        "answer": "Yes. After delivery, I include 30 days of free support for any changes or technical issues. After that, we can arrange a maintenance plan based on your needs."
+      }
+    ]
+  },
+  "form": {
+    "badge": "Contact",
+    "title": "Request a",
+    "titleAccent": "Quote",
+    "subtitle": "Fill out the form and I'll get back to you within 24 hours.",
+    "sidebarTitle": "Why choose me?",
+    "sidebarPoints": [
+      "Response within 24 hours",
+      "Free detailed quote",
+      "No hidden fees",
+      "Fast delivery",
+      "Post-delivery support"
+    ],
+    "sidebarContact": "Or contact me directly:",
+    "fields": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "e.g. John Smith",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+30 693 000 0000 (optional)",
+      "company": "Company / Brand",
+      "companyPlaceholder": "Business name (optional)",
+      "websiteType": "Website Type",
+      "websiteTypePlaceholder": "Select type",
+      "budget": "Budget",
+      "budgetPlaceholder": "Select range",
+      "deadline": "Timeline",
+      "deadlinePlaceholder": "When do you need it?",
+      "description": "Project Description",
+      "descriptionPlaceholder": "Tell me about your project. Who is your audience, what's your goal, do you have any reference sites you like?",
+      "fileUpload": "Attach File",
+      "fileUploadHint": "PDF, Word, image — up to 10MB (optional)",
+      "contactMethod": "Preferred Contact Method",
+      "privacy": "I accept the",
+      "privacyLink": "privacy policy"
+    },
+    "websiteTypes": {
+      "business": "Business Website",
+      "landing": "Landing Page",
+      "eshop": "E-shop",
+      "portfolio": "Portfolio",
+      "redesign": "Redesign existing site",
+      "other": "Other"
+    },
+    "budgets": {
+      "under300": "Up to €300",
+      "300to600": "€300 – €600",
+      "600to1000": "€600 – €1,000",
+      "over1000": "€1,000+",
+      "unsure": "Not sure yet"
+    },
+    "deadlines": {
+      "immediate": "ASAP",
+      "oneToTwo": "1-2 weeks",
+      "thisMonth": "This month",
+      "noRush": "No rush"
+    },
+    "contactMethods": {
+      "email": "Email",
+      "phone": "Phone",
+      "viber": "Viber",
+      "whatsapp": "WhatsApp"
+    },
+    "submit": "Send Request",
+    "submitting": "Sending...",
+    "successTitle": "Request received!",
+    "successMessage": "Your request was sent successfully. I'll get back to you within 24 hours.",
+    "successReset": "Submit another request",
+    "errorMessage": "Something went wrong. Please try again or email me directly.",
+    "errors": {
+      "fullNameRequired": "Full name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email address",
+      "websiteTypeRequired": "Please select a website type",
+      "budgetRequired": "Please select a budget range",
+      "deadlineRequired": "Please select a timeline",
+      "descriptionRequired": "Description is required (min 20 characters)",
+      "contactMethodRequired": "Please select a contact method",
+      "privacyRequired": "You must accept the privacy policy"
+    }
+  },
+  "footer": {
+    "tagline": "Building modern websites for professionals and businesses.",
+    "contact": "Contact",
+    "links": "Links",
+    "privacy": "Privacy Policy",
+    "copyright": "All rights reserved.",
+    "madeWith": "Built by"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated",
+    "backToHome": "Back to home",
+    "intro": "This privacy policy describes how we collect, use, and protect your personal data.",
+    "sections": [
+      {
+        "title": "What data we collect",
+        "content": "We only collect the data you voluntarily provide through the contact form: full name, email, phone (optional), company name (optional), and a description of your project."
+      },
+      {
+        "title": "Why we collect this data",
+        "content": "Your data is used exclusively to contact you regarding your website development request. It is not used for advertising purposes."
+      },
+      {
+        "title": "Data storage",
+        "content": "Your data is securely stored in our database (Supabase) and protected with encryption. It is not shared with third parties."
+      },
+      {
+        "title": "Your rights",
+        "content": "You have the right to request deletion of your data at any time. Contact me at giorgoskoytso@gmail.com and I will delete your data within 30 days."
+      },
+      {
+        "title": "Cookies",
+        "content": "This website uses only technically necessary cookies for its operation. We do not use tracking or advertising cookies."
+      }
+    ]
+  }
+}

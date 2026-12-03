@@ -1,8 +1,14 @@
 # WebDev Agency — Bilingual Freelance Website
 
+![Next.js](https://img.shields.io/badge/Next.js-16.2-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20Storage-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-Email-000000?style=for-the-badge&logo=resend&logoColor=white)
+
 A bilingual (Greek / English) website for my freelance web development services, built with Next.js 16, TypeScript, Tailwind CSS v4, Supabase and Resend. Visitors can browse services, see the work process and send a quote request with file attachments, which is stored in the database and confirmed by email.
 
-## Stack
+## 🛠 Tech Stack
 
 - **Framework**: Next.js 16 App Router + TypeScript
 - **Styling**: Tailwind CSS v4 + shadcn/ui
@@ -13,7 +19,9 @@ A bilingual (Greek / English) website for my freelance web development services,
 - **Forms**: React Hook Form + Zod
 - **Deployment**: Vercel (primary) / Netlify
 
-## Features
+---
+
+## ✨ Features
 
 - **Internationalisation**: Greek (default) and English routes with `next-intl`, translated metadata, sitemap and robots
 - **Quote request form**: React Hook Form + Zod validation on the client and again on the server
@@ -24,7 +32,9 @@ A bilingual (Greek / English) website for my freelance web development services,
 - **UI**: responsive sections (Hero, Services, Process, Portfolio, Why me, FAQ) with shadcn/ui and Framer Motion animations
 - **SEO**: per-locale metadata, `sitemap.ts`, `robots.ts`
 
-## Setup
+---
+
+## 🚀 Setup
 
 ### 1. Install dependencies
 
@@ -65,7 +75,9 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Project structure
+---
+
+## 📁 Project Structure
 
 ```
 src/
@@ -83,6 +95,8 @@ messages/                  # el.json, en.json translations
 supabase-schema.sql        # Tables, RLS policies and storage rules
 ```
 
-## Author
+---
 
-**Giorgos Koutsogiannopoulos** · [GitHub](https://github.com/koytsou)
+## 👤 Author
+
+**Giorgos Koutsogiannopoulos** · [GitHub](https://github.com/koytsou) · [LinkedIn](https://www.linkedin.com/in/giorgoskoytso)
